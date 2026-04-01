@@ -1,0 +1,16 @@
+{
+  "name": "copilot-remote-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "main": "./apps/mobile/index.ts",
+  "packageManager": "pnpm@10.10.0",
+  "scripts": {
+    "dev:server": "pnpm --filter @copilot-remote/server dev",
+    "dev:bridge": "pnpm --filter copilot-remote-vscode-bridge watch",
+    "dev:mobile": "pnpm --filter @copilot-remote/mobile start",
+    "dev:web": "pnpm --filter @copilot-remote/web dev",
+    "dev:miniapp": "pnpm --filter @copilot-remote/miniapp dev",
+    "build": "pnpm -r --filter ./apps/** --filter ./packages/** build",
+    "typecheck": "pnpm -r --filter ./apps/** --filter ./packages/** typecheck"
+  }
+}
